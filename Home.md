@@ -10,7 +10,7 @@ The customer selects the period and the program generates a payment request, whi
 
 Once the payment has been made, the system will power on for the selected time and you can start driving !!! After the end of the paid time, the system switches off and the power supply is interrupted - of course you can continue driving, but only with muscle power. The program returns to the home screen and you can book new time again. If it did not work, the start screen will be displayed and you can try it again.
 
-System setup:
+## System setup:
 
 The heart of the system is a Raspberry Pi Zero WH, which controls both the connection to the mobile network and the switching of the power supply via a relay. An e-paper display is used as a monitor, which practically also provides 4 switches for the control of the programm. I mainly used the e-paper display because it consumes very little power, actually only when the screen changes, the contrast and good readability even on sunny days. The image composition is quite long with about 6 seconds, but it will be require only 2 steps/images to complete the payment process.
 
@@ -18,7 +18,7 @@ On the server side there is a Raspberry Pi 3 B there runs a lightning node based
 
 On the client side, i choice a raspberry Pi Zero WH with an e-paper display, mainly to keep power consumption as low as possible. More problematic in power consumption is certainly the USB modem/network card, there is perhaps a better way. The relay for switching the power for the system is controlled via GPIO and also the 4 switches of the e-paper queried via GPIO.
 
-components server:
+### ## components server:
 
     Raspberry Pi 3B
     16GB microSD card
@@ -27,7 +27,7 @@ components server:
     Power adapter
     network cable
 
-components client:
+### components client:
 
     Raspberry Pi Zero WH
     16GB microSD card
@@ -38,7 +38,7 @@ components client:
     Cable, solder, hot glue, assembly tape etc.
     Self-designed case made of PLA - printed with a 3D printer (tevo tarantula)
 
-The bike:
+## The bike:
 
 A normal 28 inches men's bike with derailleur system, what I converted into a e-bike with a conversion kit from the company YOSE Power (Ebay). The conversion kit includes a 250W front engine witch complies with the legal requirements, so it can be used in normal road traffic. The conversion, that's a story for itself!
 
