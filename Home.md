@@ -20,12 +20,12 @@ On the client side, i choice a raspberry Pi Zero WH with an e-paper display, mai
 
 ### components server:
 
-*     Raspberry Pi 3B
-*     16GB microSD card
-*     Standard RPi case
-*     microUSB cable
-*     Power adapter
-*     network cable
+## *     Raspberry Pi 3B
+## *     16GB microSD card
+## *     Standard RPi case
+## *     microUSB cable
+## *     Power adapter
+## *     network cable
 
 ### components client:
 
